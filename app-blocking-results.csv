@@ -1,0 +1,215 @@
+number,app,type,publisher,vpn_sim,vpn_no_sim,foreign_resolver_sim,foreign_resolver_no_sim,local_resolver_sim,local_resolver_no_sim,outcome,app_version,device,android_version,remarks
+1,TikTok,Social,TikTok Pte. Ltd.,Not working,Works,Not working,Works,Not working,Works,SIM-dependent,17.6.1,Nexus,6.0.1,"SIM based blocking (Bypassed) [It could be based on IMSI, IMEI etc....]"
+2,Likee,Video Players and Editors,Bigo Technology Pte. Ltd.,Partial,Works,Partial,Works,Not working,Not working,SIM-dependent,3.52.2,Nexus,6.0.1,SIM based blocking (Not Bypassed)
+3,Helo,Social,Helo Holdings Ltd.,Not working,Not working,Not working,Not working,Not working,Not working,Fails everywhere,3.3.8.02,Nexus,6.0.1,App not working at all
+4,Shein,Shopping,ZOETOP BUSINESS CO. LIMITED,Works,Works,Not working,Not working,Not working,Not working,Works fully only with VPN,7.4.0,Nexus,6.0.1,The website + app is blocking any traffic from tor. Working with Hide.me VPN service.
+5,ROMWE,Shopping,Roadget Business PTE. LTD.,Works,Works,Not working,Not working,Not working,Not working,Works fully only with VPN,4.8.4,Nexus,6.0.1,Same as shein
+6,Kwai,,,Not working,Works,Not working,Not working,Not working,Not working,SIM-dependent,2.3.3,Nexus,6.0.1,Working with orbot after removing sim as well
+7,BaiduMap,Travel and Local,Baidu Map,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,9,App in Chinese
+8,Club Factory,Shopping,Club Factory,,,,,,,No result recorded,,Nexus,6.0.1,(NXDOMAIN even for main website); checked from foreign resolver
+9,News Dog,,,,,,,,,No result recorded,,Nexus,6.0.1,"The app was made only for India, the main website has no content plus, the app shows no content or any censorship message"
+10,Vigo Video,,,,,Not working,Not working,Not working,Not working,Incomplete test,10.5.0,Nexus,6.0.1,App not working at all; Out of business
+11,Meitu,Photography,Meitu (China) Limited,,,,,,,Internet not required,,Nexus,6.0.1,
+12,Vmate,,,Not working,Not working,Not working,Not working,Not working,Not working,Fails everywhere,,Nexus,6.0.1,Seems to be made only for india as competitor of tik tok.
+13,U video,,,Not working,Not working,Not working,Not working,Not working,Not working,Fails everywhere,,Nexus,6.0.1,Stuck at loading in every page.
+14,UC Browser,Browser,UCWeb Singapore Pte. Ltd.,Not working,Works,Not working,Works,Not working,Works,SIM-dependent,,Nexus,6.0.1,"Redo, shows a message that says compyling with government orders with sim. But even after using vpn it's giving option to choose indian languages to configure."
+15,Clash of Kings,Gaming,Elex Wireless,Works,Works,Works,Works,Works,Works,Works everywhere,6.20.0,Vivo U10,9,need to recheck
+16,QQ Mail,Mail Client,Tencent Technology (Shenzen) Company Ltd.,Works,Works,Works,Works,Works,Works,Works everywhere,6.1.0,Vivo U10,9,
+17,QQ Music,,,,,,,,,No result recorded,,,,The app is not available
+18,QQ Newsfeed,,,,,,,,,No result recorded,,,,
+19,Baidu,Tools,Mobile Cloud and Finance,Works,Works,Not working,Not working,Not working,Not working,Works fully only with VPN,,,,"Chinese App. Need Translation. Even in the Android settings to clear data, everything is written in CHinese."
+20,Dawn of Isles,Gaming,NetEase Games,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,9,1.84GB of game
+21,Chess Rush,Gaming,Tencent Games,Works,Works,Not working,Not working,Not working,Not working,Works fully only with VPN,,Vivo U10,9,
+23,LivU Meet new people & Video chat with strangers,,,,,,,,,No result recorded,,,,
+24,Tantan - Date For Real,Social,Tantan Hong Kong Limited,Works,Works,Not working,Not working,Not working,Not working,Works fully only with VPN,,Vivo U10,9,Was able to login with Indian Phone number using VPN. OTP based login
+25,Alipay,Finance,Alipay (Hangzhou) Technology Co. Ltd,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,9,App in chinese. Was able to login with Indian Phone number. OTP based login
+26,Youku,Video Players and Editors,Youku,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,9,App in chinese. Able to load videos after playing ads
+27,Sina News,News and Magazines,Sina.com,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,9,App in Chinese
+28,VPN for TikTok,VPN,,Not working,Not working,,,Not working,Not working,Incomplete test,,Vivo U10,9,Loading page freezes at 96%. No sign of activity after that [NO CENSORSHIP MESSAGE]
+29,Cam Scanner,Productivity,"InTSIG Information Co., Ltd",Works,Works,Works,Works,Works,Works,Works everywhere,,Nexus + Realme,,
+30,We Date-Dating App,Dating,,Not working,Not working,,,Not working,Not working,Incomplete test,,Vivo U10,9,App not working. Showing errors in Chinese(Couldn't copy paste the error to translate). Refer evidence folder
+31,DateMyAge,Dating,SOL NETWORKS LTD,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,9,
+32,AsianDate: find Asian singles,Dating,SOL NETWORKS LTD,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,9,
+33,Guys Only Dating: Gay Chat,Dating,SOL NETWORKS LTD,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,9,Created account and app was working fine.
+34,WeTV,Entertainment,WE tv,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+35,Heroes Evolved,,,Works,,Not working,,Not working,,Incomplete test,,Vivo U10,9,"Cannot install app on nexus , redmi or realme phones. Only working on Vivo U10. In case of local resolver with sim, not able to login."
+36,Conquista Online II,,,,,,,,,No result recorded,,,,Faulty App
+37,TrulyChinese - Chinese Dating App,Dating,Rometic,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,9,Created account and app was working fine.
+38,Chinese Social - Free Online Dating Video App & Chat,Lifestyle,Innovation Dating Apps,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,9,Created account and app was working fine.
+39,APUS Browser,Communication,APUS Browser Dev Team,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,9,Possible to browse. Note that the default news feed and ads are also working with this browser
+40,Tubit: Live Streams,Social,SOL NETWORKS LTD,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,9,Works fine. Login successful.
+41,Cyber Hunter,Gaming,NetEase Games,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+42,VooV Meeting - Tencent Video Conferencing,Productivity,Tencent Mobility Limited,Works,Works,Not working,Not working,Not working,Not working,Works fully only with VPN,,Vivo U10,,Failed to login with Indian Number. Login with Google was not working either. The link for Google SignUp was opened in a browser and the URL failed to load. Used VPN with French Number and it worked.
+43,ZAKZAK Pro - Live chat & video chat online,Social,ZAKZAK Pro Labs,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+44,ZAKZAK LIVE: live-streaming & video chat app,Social,ZAKZAK Pro Labs,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+45,Web Browser & Fast Explorer,Communication,iJoysoft,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+46,"Web Browser - Fast, Privacy & Light Web Explorer",Communication,iJoysoft,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+47,Web Browser - Secure Explorer,Social,iJoysoft,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+48,Lamour Love All Over The World,Social,L Team,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+49,Amour- video chat & call all over the world,,,,,,,,,No result recorded,,,,The app is not available
+50,MICO Chat: New Friends Banaen aur Live Chat karen,Social,MICO WORLD,Not working,Works,Not working,Not working,Not working,Works,SIM-dependent,,Vivo U10,,App is working with Indian phone number. Login Successful with SIM. But contents fail to load when the SIM card is present. VPN with SIM needs a recheck
+51,Kitty Live - Live Streaming & Video Live Chat,,,,,,,,,No result recorded,,,,The app is not available
+52,Malay Social Dating App to Date & Meet Singles,Lifestyle,Innovation Dating Apps,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+53,AlipayHK,Finance,Alipay (Hangzhou) Technology Co. Ltd,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+54,"Buy Cars-offer everything you need, special offers and low prices",,,,,,,,,No result recorded,,,,
+55,Cyber Hunter Lite,Gaming,,,,,,,,No result recorded,,,,
+56,"Knives Out-No rules, just fight!",Gaming,Netease Games,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,Downlaoded 4697MB after installation. Total Game size is 5.73GB
+57,Super Mecha Champions,Gaming,Netease Games,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+58,LifeAfter,Gaming,Netease Games,Works,Works,Works,Works,Works,Works,Works everywhere,1.0.177,Vivo U10,,Downloaded around 5GB+. Total Game size 6.90GB
+59,Ludo World-Ludo Superstar,Gaming,,,,,,,,No result recorded,,,,
+60,PUBG MOBILE Nordic Map: Livik,Gaming,Tencent Games,Works,Works,Not working,Not working,Not working,Not working,Works fully only with VPN,1.1.0,Vivo U10,,"""Server is busy, please try again later. Error Code: restrict-area"""
+61,PUBG MOBILE LITE,Gaming,Tencent Games,Not working,Not working,Not working,Not working,Not working,Not working,Fails everywhere,,Vivo U10,,"""Server is busy, please try again later. Error Code: restrict-area"""
+62,Rise of Kingdoms: Lost Crusade,Gaming,LilithGames,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+63,Art of Conquest: Dark Horizon,Gaming,LilithGames,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+64,Dank Tanks,Gaming,,,,,,,,No result recorded,,,,
+65,Warpath,Gaming,LilithGames,Works,Works,Works,Works,Works,Works,Works everywhere,1.02.01,Vivo U10,,
+66,Game of Sultans,Gaming,Mechanist Internet Technologies Co. Ltd.,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+67,Carrom Friends : Carrom Board & Pool Game-,Gaming,Yozoo Global,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+68,Ludo All Star- Play Online Ludo Game & Board Games,Gaming,Yozoo Global,Works,Works,Not working,Not working,Not working,Not working,Works fully only with VPN,,Vivo U10,,
+69,Bike Racing : Moto Traffic Rider Bike Racing Games,Gaming,,,,,,,,No result recorded,,Vivo U10,,Couldn't identify the app
+70,Rangers Of Oblivion : Online Action MMO RPG Game,Gaming,GTarcade(NetEase in Title Screen),Works,Works,Not working,Not working,Not working,Not working,Works fully only with VPN,,Vivo U10,,Censorship MEssage
+71,Road of Kings- Endless Glory,Gaming,SkyDragon Games,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+72,Fighting Landlords - Free and happy Fighting Landlords,Gaming,,,,,,,,No result recorded,,,,Couldn't find the app
+73,Chief Almighty: First Thunder BC,Gaming,YottaGame,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+74,MARVEL Super War NetEase Games,Gaming,NetEase Games,,,,,,,No result recorded,,,,Couldn't find the app
+75,AFK Arena,Gaming,LilithGames,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+76,Creative Destruction NetEase Games,Gaming,NetEase Games,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+77,Crusaders of Light NetEase Games,Gaming,NetEase Games,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+78,Mafia City Yotta Games,Gaming,YottaGame,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+79,Onmyoji NetEase Games,Gaming,NetEase Games,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+80,Ride Out Heroes NetEase Games,Gaming,NetEase Games,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+81,Yimeng Jianghu-Chu Liuxiang,Gaming,,,,,,,,No result recorded,,,,
+82,Legend: Rising Empire NetEase Games,Gaming,NetEase Games,Not working,,Not working,,Not working,,Incomplete test,,Realme,,"App hasn't been updated since April, 2019"
+83,Arena of Valor: 5v5 Arena Games,Gaming,,,,,,,,No result recorded,,,,The app can detect that it's not downloaded from Google play store.
+84,Soul Hunters,Gaming,LilithGames,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+85,Rules of Survival,Gaming,NetEase Games,Works,Works,Works,Works,Works,Works,Works everywhere,,,,"App hasn't been updated since November, 2019"
+86,Happy Fish,Gaming,,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+87,Conquista Online II,Gaming,"Netdragon Websoft Inc,",,,,,Works,Works,Incomplete test,,,,"Cannot log in as the whole app is in Spanish, but it was able to download updates which require a non-censored connection to server"
+88,Adore App,Dating,China Hui You Jia Technology,Not working,Not working,Not working,Not working,Not working,Not working,Fails everywhere,,Vivo U10,,Not working even with French number
+89,Alibaba Workbench,Business,Taobao,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,App in Chinese. Couldn't go beyond registration. Registration only through phone number. India is NOT present in the list of coutry codes. Didn't receive any OTP with French number(using VPN and Foreign resolver)
+90,"AliExpress – Smarter Shopping, Better Living",Shopping,Alibaba Mobile,Works,Works,Works,Works,Works,Works,Works everywhere,8.21.1,Vivo U10,,"Registration and Login successful. And able to browse items. Prices are shown in INR. But when you select your shipping location as India->Delhi, it shows ""Services to your location unavailable"""
+91,AliSuppliers Mobile App,Business,Alibaba Mobile,Works,Works,,,Not working,Not working,Incomplete test,10.5.0,Vivo U10,,Email registration failed with local resolver. OTP not received. Need to recheck
+92,"APUS Security -Antivirus, Phone security, Cleaner",Tools,APUS Group,,,,,,,Internet not required,,Vivo U10,,
+93,"APUS Turbo Cleaner 2020- Junk Cleaner, Anti-Virus",Tools,APUS Group,,,,,,,Internet not required,,Vivo U10,,
+94,Baidu Translate,,,,,,,,,No result recorded,,,,
+95,Beauty Plus,Photography,PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.,,,,,,,Internet not required,,Vivo U10,,
+96,ChinaLove: dating app for Chinese singles,Dating,Sol Networks Ltd,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+97,Clean Master – Cheetah Mobile,,,,,,,,,No result recorded,,,,
+98,CM Browers,,,,,,,,,No result recorded,,,,
+99,Date in Asia – Dating & Chat For Asian Singles,Dating,Innovation Dating Apps,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+100,DingTalk,Productivity,Taobabo,Works,Works,Partial,Partial,Partial,Partial,Works fully only with VPN,5.1.38,Vivo U10,,"Registerd with Indian Phone number with OTP using Local resolver even with SIM. But functionalities(like uploading an image) are not working with local resolver, but worked with VPN and NOT with Foreigh resolver"
+101,Cache Cleaner DU App studio(Wrong app checked),Tools,US APPFU,,,,,,,Internet not required,,Vivo U10,,
+102,Cache Cleaner DU App studio,Tools,DU APPS STUDIO (App no longer available),,,,,,,No result recorded,,,,
+103,DU battery saver,Tools,DU APPS STUDIO (App no longer available),,,,,,,No result recorded,,,,
+104,DU Browser,Tools,DU APPS STUDIO (App no longer available),,,,,,,No result recorded,,,,
+105,DU Cleaner,Tools,DU APPS STUDIO (App no longer available),,,,,,,No result recorded,,,,
+106,DU Privacy,Tools,DU APPS STUDIO (App no longer available),,,,,,,No result recorded,,,,
+107,DU Recorder,Tools,DU APPS STUDIO,,,,,,,No result recorded,,,,
+108,ES File Explorer,Tools,GreenSoft Infotech or ES Global,,,,,,,Internet not required,,,,
+109,First Love Live- super hot live beauties live online,,Cannot find the apk. Another apk exist but has wallpaper in the name,,,,,,,No result recorded,,,,
+110,"Free dating app-Singol, start your date!",Dating,Singol,,,,,Not working,Not working,Incomplete test,,Vivo U10,,
+111,Identity V,,,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+112,Isoland 2: Ashes of Time (Paid App),,,,,,,,,No result recorded,,,,
+113,Jellipop Match-Decorate your dream island!,Gaming,Microfun Limited,Works,Works,Works,Works,Works,Works,Works everywhere,7.9.2,Vivo U10,,Worked without login
+114,Lalamove India – Delivery App,,,,,,,,,No result recorded,,,,
+115,Lucky Live-Live Video Streaming App,Social,Kding. Co. Limited,Works,Works,Works,Works,Works,Works,Works everywhere,1.6.9,Vivo U10,,
+116,Mail Master,,,,,,,,,No result recorded,,,,
+117,MangoTV,Video Players and Editors,Hunan Happy Sunshine Interactive Entertainment Co Ltd,Works,Works,Partial,Partial,Partial,Partial,Works fully only with VPN,6.4.14,Vivo U10,,"Login not required. Able to search and see videos with local and foreign resolver, but not able to see home page videos(""Newtork Error""). With VPN, everything works fine even with SIM."
+118,MGTV-HunanTV official TV APP,,,,,,,,,No result recorded,,,,
+119,Mi Community,Social,Xiaomi,Works,Works,Works,Works,Works,Works,Works everywhere,4.5.11,Vivo U10,,Search is fine and MI products are loaded
+120,Mi Video Call – Xiaomi,,,,,,,,,No result recorded,,,,
+121,Mobile Legends,Gaming,Montoon,Works,Works,Works,Works,Works,Works,Works everywhere,1.5.38.5881,Vivo U10,,
+122,Mobile Taobao,Shopping,Taobao,Works,Works,Works,Works,Works,Works,Works everywhere,9.13.1,Vivo U10,,
+123,Munchkin Match: magic home building,Gaming,Microfun Limited,Works,Works,Works,Works,Works,Works,Works everywhere,2.17.0,Vivo U10,,
+124,New Video Status,,,,,,,,,No result recorded,,,,App is available in Play Store
+125,Newsdog,,,,,,,,,No result recorded,,,,
+126,Photo Wonder,Photography,YubituSoft,,,,,,,Internet not required,,Vivo U10,,
+127,QQ International,,,,,,,,,No result recorded,,,,
+128,QQ Launcher,,,,,,,,,No result recorded,,,,
+129,QQ Player,,,,,,,,,No result recorded,,,,
+130,QQ Security Center,,,,,,,,,No result recorded,,,,
+131,Rela – Lesbian Social Network,,,,,,,,,No result recorded,,,,
+132,SelfieCity,Photography,Meitu (China) Limited,,,,,,,Internet not required,,Vivo U10,,
+133,ShareIt,Tools,Smart Media4U Technology Pte. Ltd,,,,,,,Internet not required,,Vivo U10,,Censorship message shown
+134,Snack Video,,,,,,,,,No result recorded,,,,
+135,Soul- Follow the soul to find you,,,,,,,,,No result recorded,,,,
+136,Sweet Selfie,Photography,Selfie Camera & Photo Editor & Beauty Snap,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,Indian ads(Byjus app) are shown while using the app
+137,Taobao Live,Shopping,Taobao,,,,,,,No result recorded,,,,
+138,TrulyAsian – Asian Dating App,Dating,Rometic,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,Registered and logged using email
+139,UC News,,,,,,,,,No result recorded,,,,
+140,V fly Status Video,Tools,Vflyteam,Not working,Not working,Not working,Not working,Not working,Not working,Fails everywhere,,Vivo U10,,Censorship message present in all cases. The app doesn't need access to location. So likely it is not using GPS. The only permission app requires is to Calendar. Another tester can access the app with and without SIM.
+141,Vault- Hide,Business,Wafer Co.,,,,,,,Internet not required,,Vivo U10,,Ads are present
+142,Video Player All Format for Android,,,,,,,,,No result recorded,,,,
+143,Virus Cleaner,,,,,,,,,No result recorded,,,,
+144,Viva Video – QU Video Inc,Video Players and Editors,QU Video Inc,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+145,We Meet,,,,,,,,,No result recorded,,,,
+146,Weibo,Social,Weico,,,,,,,No result recorded,,Vivo U10,,
+147,WeSync,,,,,,,,,No result recorded,,,,
+148,"WeTV – Cdrama, Kdrama&More",,,,,,,,,No result recorded,,,,
+149,WeTV – TV version,,,,,,,,,No result recorded,,,,
+150,WeTV Lite,,,,,,,,,No result recorded,,,,
+151,WeWorkChina,,,,,,,,,No result recorded,,,,
+152,Wonder Camera,,,,,,,,,No result recorded,,,,
+153,Xender,,,,,,,,,No result recorded,,,,
+154,YouCam makeup,,,,,,,,,Internet not required,,,,
+155,APUS Flashlight-Free & Bright,,,,,,,,,Internet not required,,,,
+156,Cut Cut – Cut Out & Photo Background Editor,,,,,,,,,Internet not required,,,,
+157,Baidu Express Edition,,,Works,Works,Not working,Not working,Not working,Not working,Works fully only with VPN,,,,
+158,FaceU - Inspire your Beauty,,,Not working,Works,Not working,Works,Not working,Works,SIM-dependent,,Realme,,Stickers were not available in case sim is present.
+159,"ShareSave by Xiaomi: Latest gadgets, amazing deals",,,,,,,,,No result recorded,,,,It is not working in any case. The app might have discontinued.
+160,CamCard - Business Card Reader,,INTSig,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+161,CamCard Business,,INTSig,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+162,CamCard for Salesforce,,INTSig,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+163,CamOCR,Business,INTSig,,,,,,,Internet not required,1.0.4,Vivo U10,,"App is meant for recognition of passport, bank card, bar code/qr code, VIN and Malaysia ID. With and without Internet, the camera exits showing some errors(Chinese-translated to English) not related to network. Tried with VPN and Foreign resolver"
+164,InNote,,,,,,,,,Internet not required,,,,
+165,"Super Clean - Master of Cleaner, Phone Booster",,,,,,,,,Internet not required,,,,
+166,WeChat reading,,,,,,,,,No result recorded,,,,"Cannot log in, requires we chat account"
+167,Government WeChat,,,,,,,,,No result recorded,,,,Cannot find apk
+168,Small Q brush,,,,,,,,,Internet not required,,,,
+169,Pitu,,,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+170,WeChat Work,,,,,,,,,No result recorded,,,,
+171,Gallery Vault - Hide Pictures And Videos,Video Players and Editors,GalleryVault Developer Team,Works,Works,Works,Works,Works,Works,Works everywhere,3.19.5,Vivo U10,,"Though thought as an Internetless app, it requires internet to login and for cloud sync"
+172,Smart AppLock (App Protect),Tools,ThinkYeah Mobile,,,,,,,Internet not required,4.2.2,Vivo U10,,
+173,Message Lock (SMS Lock)-Gallery Vault Developer Team,Tools,ThinkYeah Mobile,,,,,,,Internet not required,2.7.5,Vivo U10,,
+174,Hide App-Hide Application Icon (AppHider),Tools,ThinkYeah Mobile,,,,,,,Internet not required,2.4.6,Vivo U10,,*An add on installation is required during the first launch
+175,AppLock,Tools,DoMobile Lab,,,,,,,Internet not required,3.3.2,Vivo U10,,
+176,AppLock Lite,Tools,DoMobile Lab,,,,,,,Internet not required,3.1.9,Vivo U10,,
+177,Dual Space - Multiple Accounts & App Cloner,Tools,DUALSPACE,,,,,,,Internet not required,3.2.6,Vivo U10,,There are LITE and PRO versions of the same app (same name) which are available in Play Store
+178,Music - Mp3 Player,Video Players and Editors,iJoysoft,,,,,,,Internet not required,2.3.5,Vivo U10,,
+179,Music Player - Audio Player & 10 Bands Equalizer,Music and Audio,iJoysoft,,,,,,,Internet not required,1.8.2,Vivo U10,,
+180,HD Camera Selfie Beauty Camera,Photography,iJoysoft,,,,,,,Internet not required,2.1.0,Vivo U10,,
+181,Cleaner - Phone Booster,Productivity,iJoysoft,,,,,,,Internet not required,,Vivo U10,,
+182,HuVideo Player All Format for Android,,,,,,,,,No result recorded,,,,Cannot find apk
+183,Photo Gallery HD & Editor,Photography,iJoysoft,,,,,,,Internet not required,,Vivo U10,,
+184,Photo Gallery & Album,Tools,iJoysoft,,,,,,,Internet not required,,Vivo U10,,
+185,Music Player - Bass Booster - Free Download,Photography,iJoysoft,,,,,,,Internet not required,,Vivo U10,,
+186,HD Camera - Beauty Cam with Filters & Panorama,Photography,iJoysoft,,,,,,,Internet not required,,Vivo U10,,
+187,HD Camera Pro & Selfie Camera,Photography,iJoysoft,,,,,,,Internet not required,,Vivo U10,,
+188,Music Player - MP3 Player & 10 Bands Equalizer,Music and Audio,iJoysoft,,,,,,,Internet not required,,Vivo U10,,
+189,Gallery HD,Photography,iJoysoft,,,,,,,Internet not required,,Vivo U10,,
+190,Music player - Audio Player,,,,,,,,,No result recorded,,,,
+191,Video Player - All Format HD Video Player,Video Players and Editors,iJoysoft,,,,,,,Internet not required,,Vivo U10,,
+192,MV Master - Make Your Status Video & Community,,,,,,,,,No result recorded,,,,
+193,MV Master - Best Video Maker & Photo Video Editor,,,,,,,,,No result recorded,,,,
+194,APUS Message Center-Intelligent management,,,,,,,,,Internet not required,,,,
+195,"Z Camera - Photo Editor, Beauty Selfie, Collage",Photography,Best Free Video Editor & Video Maker Dev,,,,,,,Internet not required,,Vivo U10,,*Internet required for purchases
+196,"GO SMS Pro - Messenger, Free Themes, Emoji",Communication,Best Free Video Editor & Video Maker Dev,,,,,,,Internet not required,7.96,Vivo U10,,*Internet required for purchases
+197,U-Dictionary: Oxford Dictionary Free Now Translate,Education,Talent Education Inc,Works,Works,Works,Works,Works,Works,Works everywhere,4.7.5,Vivo U10,,
+198,Ulike - Define your selfie in trendy style,,,,,,,,,No result recorded,,,,
+199,Netease News,,,Works,Works,Works,Works,Works,Works,Works everywhere,5.4.1,redmi,9,
+200,Penguin FM,,,Works,Works,Works,Works,Works,Works,Works everywhere,,redmi,9,The apk is found by the name of pinguin radio
+201,Murderous Pursuits,,,Works,Works,Works,Works,Works,Works,Works everywhere,,,,
+202,Tencent Watchlist (Tencent Technology,,,,,,,,,No result recorded,,,,Cannot find apk
+203,Learn Chinese AI-Super Chinese,,,Works,Works,Works,Works,Works,Works,Works everywhere,,redmi,9,
+204,HUYA LIVE – Game Live Stream,,,Works,Works,Works,Works,Works,Works,Works everywhere,,redmi,9,
+205,Little Q Album,,,,,,,,,No result recorded,,,,Cannot find apk
+206,Hi Meitu,Photography,Meitu(China) Limited,,,,,,,Internet not required,,,,
+207,Mobile Legends: Pocket,Gaming,Montoon,Works,Works,Works,Works,Works,Works,Works everywhere,,Vivo U10,,
+208,Penguin E-sports Live assistant,Tools,Tencent Technology(Shenzen) Company Ltd,,,,,,,No result recorded,,Vivo U10,9,Chinese app. Login options with WeChat and QQ. And login failed with QQ. Need to recheck
+209,iPick,Lifestyle(social food app),Tencent Mobility Limited,Works,Works,Not working,Not working,Not working,Not working,Works fully only with VPN,2.2.1,Vivo U10,9,"Unstable App. App non-responsive while browisng. Last Updated: July 2016.Three login options(FB-NotWorking,WeChat and to skip login) No SIM dependency. But some contents are being loaded with VPN. Nothing is loaded with Foreign resolver"
+210,Beauty Camera Plus - Sweet Camera & Face Selfie,Photography,High Net Soft,,,,,,,Internet not required,5.6.300,Vivo U10,,
+211,Parallel Space Lite - Dual App,,,,,,,,,Internet not required,,,,
+212,Parallel Space,,,,,,,,,Internet not required,,,,
+213,"APUS Launcher Pro- Theme, Live Wallpapers, Smart",,,,,,,,,Internet not required,,,,
+214,"APUS Launcher -Theme, Call Show, Wallpaper, HideApps",,,,,,,,,Internet not required,,,,
+215,Xender,,,,,,,,,Internet not required,,,,
